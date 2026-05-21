@@ -2,11 +2,13 @@
 
 namespace Database\Seeders;
 
+use App\Models\User;
 use DB;
 use Hash;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use Faker\Factory as Faker;
+use Illuminate\Container\Attributes\DB as AttributesDB;
 use Illuminate\Support\Facades\DB as FacadesDB;
 use Illuminate\Support\Facades\Hash as FacadesHash;
 
@@ -35,12 +37,7 @@ class UserSeeder extends Seeder
 
         }
 
-        // DB::table('users')->insert([
-        //     'firstname' => 'Asep',
-        //     'lastname' => 'Ujang',
-        //     'npm' => '5520123457',
-        //     'email' => 'asep@gmail.com',
-        //     'password' => Hash::make('password')
-        // ]);
+
+
     }
 }

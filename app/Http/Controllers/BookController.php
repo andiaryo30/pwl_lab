@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Book;
 use App\Models\Bookshelf;
+use Barryvdh\DomPDF\Facade\Pdf;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 
@@ -106,4 +107,14 @@ class BookController extends Controller
         );
         return redirect()->route('books')->with($notification);
     }
+
+        // public function print_bookd()
+        // {
+        //     $books = Book::all();
+
+        //     $Pdf = Pdf::loadview('books.print', ['books' => $books]);
+        //     return $Pdf->download('data_buku.pdf');
+
+
+        // }
 }
